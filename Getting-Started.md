@@ -40,5 +40,6 @@ describe('MessageQueue', () => {
 
     expect(queue).toHaveEmptyQueue(); // Check if the queue is now empty.
   });
+});
 ```
 
